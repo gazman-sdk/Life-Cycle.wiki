@@ -1,6 +1,3 @@
-Releaselog
-----------
-
 **5/31/2015**
 
 - Fixed synchronizations bugs in signal. Now you can add signal while signal is been dispatched, it will be added to the current dispatch cycle or to the next one.
